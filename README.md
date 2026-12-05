@@ -129,10 +129,11 @@ Access the profiler directly in your web browser:
 [**https://nlp4ed.com/SenseCEFR/**](https://nlp4ed.com/SenseCEFR/)
 
 ### Option 2: Offline Local Execution
-Download the source code as a ZIP (or clone this repository) and open **[`index.html`](index.html)** in any web browser:
+Download the source code as a ZIP (or clone this repository) and open **[`index.html`](index.html)** in any web browser, or serve it locally:
 ```bash
 git clone https://github.com/NLP4Ed/SenseCEFR.git
 cd SenseCEFR
+python -m http.server 8080
 ```
 
 ---
